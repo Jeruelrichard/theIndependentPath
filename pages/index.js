@@ -20,7 +20,7 @@ export async function getStaticProps() {
       siteDescription:
         process.env.SITE_DESCRIPTION ||
         "A guide to reclaiming high agency, questioning norms, and trading narrow pursuits for a life's mission that is bigger than yourself.",
-      siteUrl: process.env.SITE_URL || "https://your-vercel-url.vercel.app",
+      siteUrl: process.env.SITE_URL || "https://theindependentpath-jeruelrichard.vercel.app",
       embedUrl: process.env.SUBSTACK_EMBED_URL || FALLBACK_EMBED
     },
     revalidate: 900

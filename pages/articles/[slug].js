@@ -71,7 +71,7 @@ export async function getStaticProps({ params }) {
     props: {
       article,
       siteName: process.env.SITE_NAME || "The Independent Path|Jeruel Richard",
-      siteUrl: process.env.SITE_URL || "https://your-vercel-url.vercel.app",
+      siteUrl: process.env.SITE_URL || "https://theindependentpath-jeruelrichard.vercel.app",
       embedUrl: process.env.SUBSTACK_EMBED_URL || FALLBACK_EMBED
     },
     revalidate: 900
@@ -123,7 +123,7 @@ export default function ArticlePage({ article, siteName, siteUrl, embedUrl }) {
           </p>
           <section className="article-subscribe">
             <h2>Subscribe</h2>
-            <p>Get new essays and ideas directly from Substack.</p>
+            <p>Get new articles and ideas directly from Substack.</p>
             <iframe
               src={embedUrl}
               width="480"
